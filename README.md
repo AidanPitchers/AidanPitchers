@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Aidan 
 
-<!--
-**AidanPitchers/AidanPitchers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering graduate (BIT, Eduvos) who enjoys problem solving and building applications.
+I'm currently focusing on expanding my backend skills like designing APIs, working with databases and coding in Java.
 
-Here are some ideas to get you started:
+ **Open to:** 
+ graduate programmes and junior Java software engineering roles in Johannesburg.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Tech I work with
+- **Languages:** Java, Python, SQL, PHP, JavaScript, HTML, CSS
+- **Backend:** REST APIs, relational databases
+- **Tools:** Git, GitHub, IntelliJ IDEA, VS Code, Firebase, ClickUp
+
+## Currently working on
+- Building backend projects with **Java and Spring Boot**
+- Practising **data structures and algorithms** in Java
+
+## Projects
+- **[PatchCollab](https://github.com/AidanPitchers/PatchCollab):** team-built developer collaboration app. I built the Projects feature end to end: browsing, creating and joining projects, join requests and member management. *(Flutter, Dart, Firebase, Riverpod)*
+- **C2C Marketplace:** customer-to-customer marketplace, originally built in PHP. Currently rebuilding it in Java and Spring Boot.
+
+## Outside of code
+I run Phoenix Pyro Blox, a small business I took over from my father
+I'm a competitive powerlifter who recently competed in provincials and qualified for nationals.
+
+## Connect with me
+- [LinkedIn]([LINKEDIN-LINK](https://www.linkedin.com/in/aidanpitchers))
