@@ -24,4 +24,4 @@ I run Phoenix Pyro Blox, a small business I took over from my father
 I'm a competitive powerlifter who recently competed in provincials and qualified for nationals.
 
 ## Connect with me
-- [LinkedIn]([LINKEDIN-LINK](https://www.linkedin.com/in/aidanpitchers))
+- [LinkedIn](https://www.linkedin.com/in/aidanpitchers)
